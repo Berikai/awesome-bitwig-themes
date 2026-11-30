@@ -46,6 +46,10 @@ You can create a pull request or create an issue with your github repository to 
 <!-- RAW: https://raw.githubusercontent.com/lenninst/Nord_BitwigTheme/refs/heads/main/nord.json -->
 <img src="https://raw.githubusercontent.com/lenninst/Nord_BitwigTheme/main/img/Nord_BitwigTheme.png" alt="Nord" width="768"/>
 
+## [Rosé Pine Moon](https://github.com/lenninst/RosePineMoon_Bitwig) by [@lenninst](https://github.com/lenninst)
+<!-- RAW: https://raw.githubusercontent.com/lenninst/RosePineMoon_Bitwig/refs/heads/main/rosePineMoon.json -->
+<img src="https://raw.githubusercontent.com/lenninst/RosePineMoon_Bitwig/main/img/moon.png" alt="Rosé Pine Moon" width="768"/>
+
 ## [Horizon](https://github.com/PatrickWulfe/horizon-bitwig-theme) by [@PatrickWulfe](https://github.com/PatrickWulfe)
 <!-- RAW: https://raw.githubusercontent.com/PatrickWulfe/horizon-bitwig-theme/refs/heads/main/horizon.bte -->
 <img src="https://raw.githubusercontent.com/PatrickWulfe/horizon-bitwig-theme/53c14b9b6130e1094bdf64093d7e5414de8b570d/screenshots/Screenshot%202024-09-01%20010344.png" alt="Horizon" width="768" />
