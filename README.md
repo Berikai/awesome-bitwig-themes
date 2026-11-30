@@ -77,3 +77,7 @@ You can create a pull request or create an issue with your github repository to 
 ## [Graphite](https://github.com/notgabriels-sys/bitwig-themes) by [@notgabriels-sys](https://github.com/notgabriels-sys)
 <!-- RAW: [NOT_AVAILABLE] -->
 <img src="https://raw.githubusercontent.com/notgabriels-sys/bitwig-themes/refs/heads/main/assets/host-6.1.4/porcelain.jpg" alt="Graphite" width="768"/>
+
+## [Rosé Pine Moon](https://github.com/lenninst/RosePineMoon_Bitwig) by [@lenninst](https://github.com/lenninst)
+<!-- RAW: https://raw.githubusercontent.com/lenninst/RosePineMoon_Bitwig/refs/heads/main/rosePineMoon.json -->
+<img src="https://raw.githubusercontent.com/lenninst/RosePineMoon_Bitwig/main/img/moon.png" alt="Rosé Pine Moon" width="768"/>
